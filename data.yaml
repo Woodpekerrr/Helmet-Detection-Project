@@ -1,0 +1,4 @@
+train: C:/Users/Pootawan/PycharmProjects/yolov11/data/03_dataset/images/train
+val: C:/Users/Pootawan/PycharmProjects/yolov11/data/03_dataset/images/val
+nc: 4                          # จำนวนคลาส (ในที่นี้คือ helmet และ no-helmet)
+names: ['no-helmet', 'helmet', 'person', 'motorcycle'] # รายชื่อคลาส
